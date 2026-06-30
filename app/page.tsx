@@ -20,7 +20,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen flex items-center justify-center bg-slate-50">
       <div className="text-center px-6 py-8 rounded-3xl shadow-lg bg-white">
-        <p className="text-sm text-gray-500">Redirecting to the correct page...</p>
+        <p className="text-sm text-gray-500">Redirecting ...</p>
       </div>
     </main>
   )
